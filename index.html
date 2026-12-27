@@ -1,14 +1,214 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Desi Sahet Store</title>
-<style>*{box-sizing:border-box}body{margin:0;font:16px system-ui;background:#fff8ed;color:#302016}header{background:#173b29;color:white;text-align:center;padding:30px 16px}h1{margin:0}main{max-width:900px;margin:auto;padding:20px 16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}article,form{background:white;border:1px solid #e4d4bb;border-radius:16px;padding:18px}h2{color:#173b29;margin-top:28px}h3{margin:0}.price{font-size:22px;color:#9a390d;font-weight:bold}button,.btn{background:#17663c;color:white;border:0;border-radius:9px;padding:11px 16px;font:inherit;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}.qty{display:flex;align-items:center;gap:15px;margin-top:12px}form,label{display:grid;gap:10px}input{font:inherit;padding:11px;border:1px solid #aaa;border-radius:8px;width:100%}.note{background:#ffedc5;padding:12px;border-radius:10px}footer{text-align:center;padding:24px}.total{font-size:22px;font-weight:bold}p{line-height:1.5}
-:root{--ink:#18392a;--gold:#b05a1b;--cream:#fff8ed}html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at top right,#f4dfb8,transparent 35%),#fff8ed;color:#30271f}header{position:relative;overflow:hidden;background:linear-gradient(125deg,#102d21,#24543a);padding:54px 20px 42px;box-shadow:0 8px 30px #18392a25}header:before{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-150px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff08;pointer-events:none}h1{font-size:clamp(34px,6vw,58px);letter-spacing:-1.8px;animation:rise .6s ease both}header p{color:#f6d8a2;font-size:17px}header .btn{background:#f8e8c5;color:#18392a;margin-top:8px}main{max-width:1000px;padding:24px 18px 48px}.note{background:#f5e5c7;border:1px solid #e6d2ab;color:#563c1c;text-align:center;border-radius:14px}h2{font-size:clamp(23px,4vw,32px);letter-spacing:-.7px;display:flex;align-items:center;gap:10px;margin:32px 0 16px}h2:before{content:"";width:5px;height:27px;border-radius:5px;background:#bc792d}.grid{gap:18px}article,form{border:1px solid #e8d9c1;border-radius:20px;box-shadow:0 8px 24px #563c1c0c;background:#fffdf8}article{position:relative;overflow:hidden;padding:0 20px 20px;transition:transform .22s,box-shadow .22s;animation:rise .5s ease both}article:hover{transform:translateY(-5px);box-shadow:0 14px 30px #563c1c20}.product-art{height:110px;margin:0 -20px 18px;display:grid;place-items:center;background:linear-gradient(135deg,#f3e1ba,#e9c88e);font-size:52px;position:relative}.product-art:after{content:"";position:absolute;width:100px;height:100px;border:1px solid #ffffff70;border-radius:50%;box-shadow:0 0 0 15px #ffffff25}.product-art.sweet{background:linear-gradient(135deg,#f8e2d5,#e8c49f)}h3{font-size:21px;color:var(--ink)}article p{color:#6a5b4c;margin:7px 0}.price{color:#a44a16;font-size:23px}.qty{background:#f4eee2;border-radius:12px;justify-content:space-between;padding:5px;max-width:175px}.qty button{padding:6px 14px;border-radius:9px}.qty span{font-weight:700}button,.btn{transition:transform .16s,background .16s,box-shadow .16s}button:hover,.btn:hover{background:#20563a;box-shadow:0 4px 12px #18392a25;transform:translateY(-1px)}button:active{transform:scale(.97)}form{padding:clamp(18px,4vw,30px);gap:15px}label{gap:6px;color:#284632}input{border:1px solid #d7cbb8;background:#fff;color:#30271f;border-radius:11px}input:focus{outline:2px solid #57916c;outline-offset:1px}.total{color:var(--ink);background:#edf3e8;padding:14px;border-radius:12px}#summary{color:#685644}#status{margin:0;color:#24543a}footer{color:#756553;border-top:1px solid #e4d4bb}button:focus-visible,a:focus-visible{outline:3px solid #bd772b;outline-offset:3px}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}@media(max-width:480px){header{padding:34px 15px 26px}.grid{grid-template-columns:1fr 1fr;gap:10px}article{padding:0 12px 12px;border-radius:15px}.product-art{margin:0 -12px 12px;height:82px;font-size:38px}h3{font-size:16px}.price{font-size:18px}.qty{gap:5px}.qty button{padding:5px 10px}article p{font-size:13px}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desi Sahet Store | Homemade Food Delivery in Bahawalpur</title>
+<meta name="description" content="Homemade Chicken Biryani, Matar Pulao, Alsi ke Laddoo and Daal ki Barfi in Bahawalpur. Order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#14452f;--leaf:#2f7a4f;--cream:#f8f1df;--paper:#fffaf0;--gold:#e0a32e;--ink:#213128}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3,.brand{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.15}
+.wrap{width:min(1040px,92%);margin:auto}
+a,button,input{font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{background:var(--green);color:var(--cream);padding:18px 0 72px;border-radius:0 0 50% 50%/0 0 36px 36px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-size:1.4rem}
+nav a{color:var(--cream);border:1px solid var(--gold);padding:6px 16px;border-radius:30px;text-decoration:none}
+.hero{text-align:center;padding-top:48px}
+.hero h1{font-size:clamp(2.1rem,6vw,3.6rem);margin-bottom:10px}
+.hero p{max-width:520px;margin:auto}
+.btn{display:inline-block;background:var(--gold);color:var(--green);border:0;font-weight:700;padding:13px 30px;border-radius:40px;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0003}
+.hero .btn{margin-top:22px}
+section{padding:40px 0}
+h2{font-size:1.9rem;color:var(--green);text-align:center}
+.tabs{display:flex;justify-content:center;gap:8px;margin:18px 0 8px}
+.tabs button{padding:10px 24px;border-radius:30px;border:2px solid var(--green);background:transparent;color:var(--green);font-weight:700;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--green);color:var(--cream)}
+.date{text-align:center;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;max-width:760px;margin:auto}
+.card{background:var(--paper);border:1px solid #14452f26;border-radius:22px;overflow:hidden;animation:in .4s ease;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 30px #14452f2e}
+.pic{height:170px;display:grid;place-items:center;font-size:5rem;background:radial-gradient(circle,#fffaf0 34%,var(--leaf) 35% 37%,#dcebd6 38%)}
+.pic img{width:100%;height:100%;object-fit:cover}
+.info{padding:18px}
+.info h3{font-size:1.35rem}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.price{font-weight:700;color:var(--leaf);font-size:1.15rem}
+.qty{display:flex;align-items:center;gap:12px}
+.qty button{width:38px;height:38px;border-radius:50%;border:0;background:var(--green);color:var(--cream);font-size:1.3rem;cursor:pointer}
+.qty button:active{transform:scale(.9)}
+.box{background:var(--paper);border-radius:24px;padding:26px;max-width:620px;margin:24px auto 0;border-top:6px solid var(--gold)}
+#summary{list-style:none}
+#summary li,.total{display:flex;justify-content:space-between;gap:12px;padding:6px 0}
+.total{border-top:2px dashed #14452f55;font-weight:700;font-size:1.3rem;margin-bottom:18px}
+label{display:block;font-weight:700;margin-bottom:14px}
+input{width:100%;margin-top:4px;padding:12px;border-radius:12px;border:1px solid #14452f55;background:#fff;font-weight:400}
+.box .btn{width:100%}
+#error{color:#a3261b;font-weight:700;margin-bottom:10px}
+.note{text-align:center;margin-top:12px;font-size:.92rem}
+footer{background:var(--green);color:var(--cream);text-align:center;padding:30px 0 90px}
+.wa{position:fixed;right:16px;bottom:16px;background:#1f9d55;color:#fff;padding:12px 20px;border-radius:40px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px #0004;transition:transform .2s}
+.wa:hover{transform:scale(1.07)}
+@keyframes in{from{opacity:0;transform:scale(.96)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-<header><h1>Desi Sahet Store</h1><p>Ghar Jaisa Swad, Sehat ke Sath</p><a class="btn" href="https://wa.me/923206762272" target="_blank" rel="noopener">WhatsApp Help: 03206762272</a></header>
-<main><p class="note">Delivery only in Bahawalpur · 2 PM – 5 PM</p><h2>Thursday Special</h2><div class="grid" id="thu"></div><h2>Sunday Special</h2><div class="grid" id="sun"></div><h2>Place Your Order</h2>
-<form id="order"><div id="summary">Select products above.</div><div class="total" id="total">Total: Rs. 0</div><label>Customer name<input id="name" required maxlength="100" autocomplete="name"></label><label>WhatsApp number<input id="phone" required type="tel" placeholder="03xxxxxxxxx" maxlength="16"></label><label>Town in Bahawalpur<input id="town" required maxlength="120"></label><label>Nearby famous road<input id="road" required maxlength="160"></label><p>WhatsApp par message send karein. Store ki confirmation ke baad order confirm hoga.</p><button type="submit">Send Order on WhatsApp</button><p id="status" role="status"></p></form></main><footer>© Desi Sahet Store · Bahawalpur</footer>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav><div class="brand">Desi Sahet Store</div><a href="#order">Your order</a></nav>
+    <div class="hero">
+      <h1>Ghar ka khana, aap ke darwazay tak</h1>
+      <p>Homemade food from our kitchen, delivered in Bahawalpur every Thursday and Sunday, 2 PM to 5 PM.</p>
+      <a class="btn" href="#menu">See the menu</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="menu">
+    <h2>Our menu</h2>
+    <div class="tabs">
+      <button type="button" data-day="4">Thursday</button>
+      <button type="button" data-day="0">Sunday</button>
+    </div>
+    <p class="date" id="date" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="order">
+    <h2>Your order</h2>
+    <form class="box" id="form" novalidate>
+      <ul id="summary"></ul>
+      <div class="total"><span>Total</span><span id="total">Rs. 0</span></div>
+      <label>Your name<input id="name" autocomplete="name" required></label>
+      <label>WhatsApp number<input id="phone" type="tel" inputmode="numeric" placeholder="03XXXXXXXXX" autocomplete="tel" required></label>
+      <label>Town or area in Bahawalpur<input id="town" required></label>
+      <label>Nearby famous road or landmark<input id="road" required></label>
+      <p id="error" role="alert"></p>
+      <button class="btn">Place order on WhatsApp</button>
+      <p class="note">Delivery only in Bahawalpur. Your order is confirmed once we reply on WhatsApp.</p>
+    </form>
+  </section>
+</main>
+
+<footer><div class="wrap"><div class="brand">Desi Sahet Store</div><p>Bahawalpur, Pakistan<br>WhatsApp 0320 6762272</p></div></footer>
+<a class="wa" href="https://wa.me/923206762272?text=Assalam%20o%20Alaikum%2C%20I%20need%20help%20with%20an%20order." target="_blank" rel="noopener">WhatsApp support</a>
+
 <script>
-const products=[{name:'Chicken Biryani',detail:'1 complete leg piece + raita & salad',price:500,day:'thu'},{name:'Matar Pulao',detail:'Simple, tasty pulao',price:350,day:'thu'},{name:'Alsi ke Laddoo',detail:'6 pieces with dry fruits',price:180,day:'sun'},{name:'Daal ki Barfi',detail:'6 pieces with dry fruits',price:180,day:'sun'}];
-const qty=products.map(()=>0), el=id=>document.getElementById(id);
-function render(){products.forEach((p,i)=>el('q'+i).textContent=qty[i]);el('summary').textContent=products.map((p,i)=>qty[i]?p.name+' × '+qty[i]:'').filter(Boolean).join(' | ')||'Select products above.';el('total').textContent='Total: Rs. '+products.reduce((s,p,i)=>s+p.price*qty[i],0)}
-products.forEach((p,i)=>{const card=document.createElement('article');card.innerHTML=`<div class="product-art ${p.day==='sun'?'sweet':''}" aria-hidden="true">${['🍗','🍚','🍬','🍯'][i]}</div><h3>${p.name}</h3><p>${p.detail}</p><div class="price">Rs. ${p.price}${i>=2?' / 6 pieces':''}</div><div class="qty"><button type="button" aria-label="Remove ${p.name}">−</button><span id="q${i}">0</span><button type="button" aria-label="Add ${p.name}">+</button></div>`;const b=card.querySelectorAll('button');b[0].onclick=()=>{qty[i]=Math.max(0,qty[i]-1);render()};b[1].onclick=()=>{qty[i]++;render()};el(p.day).appendChild(card)});
-el('order').addEventListener('submit',e=>{e.preventDefault();if(!qty.some(Boolean)){el('status').textContent='Please select a product first.';return}const val=id=>el(id).value.trim();if(['name','phone','town','road'].some(id=>!val(id))){el('status').textContent='Please fill all fields.';return}const lines=products.map((p,i)=>qty[i]?p.name+' ('+(p.day==='thu'?'Thursday':'Sunday')+') × '+qty[i]+' = Rs. '+p.price*qty[i]:'').filter(Boolean);const total=products.reduce((s,p,i)=>s+p.price*qty[i],0);const msg=['Assalam o Alaikum! Desi Sahet Store order:',...lines,'Total: Rs. '+total,'Name: '+val('name'),'Phone: '+val('phone'),'Town: '+val('town'),'Nearby road: '+val('road'),'Please confirm my order.'].join('\n');window.open('https://wa.me/923206762272?text='+encodeURIComponent(msg),'_blank','noopener');el('status').textContent='WhatsApp khulne par message send karein. Order abhi confirm nahi hua.'});render();
-</script></html>
+const WHATSAPP = "923206762272";
+const CUTOFF_HOUR = 12; // same-day orders close at 12 PM Pakistan time
+
+// Real photo lagani ho to img mein file name likhein, e.g. img:"biryani.jpg"
+const MENU = {
+  4: [
+    {name:"Chicken Biryani", desc:"1 leg piece, with raita and salad", price:500, unit:"per plate", icon:"🍗", img:""},
+    {name:"Matar Pulao", desc:"Homemade rice cooked with green peas", price:350, unit:"per plate", icon:"🍛", img:""}
+  ],
+  0: [
+    {name:"Alsi ke Laddoo", desc:"Minimum order: 6 pieces", price:180, unit:"for 6 pieces", pack:6, icon:"🟤", img:""},
+    {name:"Daal ki Barfi", desc:"Minimum order: 6 pieces", price:180, unit:"for 6 pieces", pack:6, icon:"🟨", img:""}
+  ]
+};
+
+const $ = id => document.getElementById(id);
+const qty = {};
+
+// Pakistan is UTC+5 all year; read the result with getUTC* methods
+function nextDate(day){
+  const now = new Date(Date.now() + 5*3600*1000);
+  let add = (day - now.getUTCDay() + 7) % 7;
+  if(add === 0 && now.getUTCHours() >= CUTOFF_HOUR) add = 7;
+  return new Date(now.getTime() + add*86400000);
+}
+const dateText = day => nextDate(day).toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"});
+
+let active = nextDate(4) < nextDate(0) ? 4 : 0;
+
+const count = item => qty[item.name] || 0;
+const amount = item => item.pack ? `${count(item)*item.pack} pieces` : `${count(item)} plate(s)`;
+const chosen = () => MENU[active].filter(count);
+const total = () => chosen().reduce((s,i) => s + i.price*count(i), 0);
+
+function renderMenu(){
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-pressed", +b.dataset.day === active));
+  $("date").textContent = `Delivery on ${dateText(active)}, 2 PM to 5 PM`;
+  $("grid").innerHTML = MENU[active].map((i,n) => `
+    <article class="card">
+      <div class="pic">${i.img ? `<img src="${i.img}" alt="${i.name}">` : `<span aria-hidden="true">${i.icon}</span>`}</div>
+      <div class="info">
+        <h3>${i.name}</h3><p>${i.desc}</p>
+        <p class="price">Rs. ${i.price} <small>${i.unit}</small></p>
+        <div class="row"><span id="a${n}"></span>
+          <div class="qty">
+            <button type="button" data-n="${n}" data-step="-1" aria-label="Remove ${i.name}">−</button>
+            <b id="q${n}"></b>
+            <button type="button" data-n="${n}" data-step="1" aria-label="Add ${i.name}">+</button>
+          </div>
+        </div>
+      </div>
+    </article>`).join("");
+  update();
+}
+
+function update(){
+  MENU[active].forEach((i,n) => {
+    $("q"+n).textContent = count(i);
+    $("a"+n).textContent = count(i) ? amount(i) : "";
+  });
+  $("summary").innerHTML = chosen().map(i => `<li><span>${i.name}, ${amount(i)}</span><span>Rs. ${i.price*count(i)}</span></li>`).join("")
+    || "<li>No items yet. Tap + on the menu to add food.</li>";
+  $("total").textContent = "Rs. " + total();
+  $("error").textContent = "";
+}
+
+document.querySelector(".tabs").onclick = e => {
+  if(!e.target.dataset.day) return;
+  active = +e.target.dataset.day;
+  renderMenu();
+};
+
+$("grid").onclick = e => {
+  const {n, step} = e.target.dataset;
+  if(!step) return;
+  const item = MENU[active][n];
+  qty[item.name] = Math.min(50, Math.max(0, count(item) + +step));
+  update();
+};
+
+$("form").onsubmit = e => {
+  e.preventDefault();
+  const [name, phone, town, road] = ["name","phone","town","road"].map(id => $(id).value.trim());
+  const number = phone.replace(/[\s-]/g,"");
+  let error = "";
+  if(!chosen().length) error = "Add at least one item from the menu.";
+  else if(!name || !town || !road) error = "Fill in your name, town and nearby road.";
+  else if(!/^(\+92|92|0)3\d{9}$/.test(number)) error = "Enter a valid mobile number, like 03001234567.";
+  $("error").textContent = error;
+  if(error) return;
+
+  const lines = chosen().map(i => `• ${i.name}: ${amount(i)} = Rs. ${i.price*count(i)}`);
+  const message = [
+    "Assalam o Alaikum, I want to place an order.", "",
+    "Delivery: " + dateText(active) + ", 2 PM to 5 PM",
+    ...lines,
+    "Total: Rs. " + total(), "",
+    "Name: " + name,
+    "WhatsApp: " + number,
+    "Town: " + town,
+    "Nearby road: " + road,
+    "City: Bahawalpur"
+  ].join("\n");
+  location.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
+};
+
+renderMenu();
+</script>
+</body>
+</html>
