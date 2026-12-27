@@ -15,15 +15,14 @@ h1,h2,h3,.brand{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.15}
 .wrap{width:min(1040px,92%);margin:auto}
 a,button,input{font:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-header{background:var(--green);color:var(--cream);padding:18px 0 72px;border-radius:0 0 50% 50%/0 0 36px 36px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand{font-size:1.4rem}
-nav a{color:var(--cream);border:1px solid var(--gold);padding:6px 16px;border-radius:30px;text-decoration:none}
-.hero{text-align:center;padding-top:48px}
+.top{position:sticky;top:0;z-index:5;background:var(--green);color:var(--cream);box-shadow:0 4px 14px #0003}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:12px 0}
+.brand{font-size:1.35rem;color:var(--cream);text-decoration:none}
+.links{display:flex;gap:18px}.links a,footer a{color:var(--cream)}.links a{text-decoration:none;font-weight:700}
+.links a:hover{color:var(--gold)}
+.hero{min-height:420px;display:grid;place-items:center;text-align:center;color:#fff;padding:56px 0;background:linear-gradient(#0e3222cc,#0e3222a6),url("https://commons.wikimedia.org/wiki/Special:FilePath/Sindhi%20Biryani.JPG?width=1600") center/cover,var(--green)}
 .hero h1{font-size:clamp(2.1rem,6vw,3.6rem);margin-bottom:10px}
 .hero p{max-width:520px;margin:auto}
-.btn{display:inline-block;background:var(--gold);color:var(--green);border:0;font-weight:700;padding:13px 30px;border-radius:40px;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0003}
 .hero .btn{margin-top:22px}
 section{padding:40px 0}
 h2{font-size:1.9rem;color:var(--green);text-align:center}
@@ -34,8 +33,8 @@ h2{font-size:1.9rem;color:var(--green);text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;max-width:760px;margin:auto}
 .card{background:var(--paper);border:1px solid #14452f26;border-radius:22px;overflow:hidden;animation:in .4s ease;transition:transform .25s,box-shadow .25s}
 .card:hover{transform:translateY(-6px);box-shadow:0 16px 30px #14452f2e}
-.pic{height:170px;display:grid;place-items:center;font-size:5rem;background:radial-gradient(circle,#fffaf0 34%,var(--leaf) 35% 37%,#dcebd6 38%)}
-.pic img{width:100%;height:100%;object-fit:cover}
+.pic{position:relative;height:200px;display:grid;place-items:center;font-size:5rem;background:radial-gradient(circle,#fffaf0 34%,var(--leaf) 35% 37%,#dcebd6 38%)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .info{padding:18px}
 .info h3{font-size:1.35rem}
 .row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
@@ -52,7 +51,10 @@ input{width:100%;margin-top:4px;padding:12px;border-radius:12px;border:1px solid
 .box .btn{width:100%}
 #error{color:#a3261b;font-weight:700;margin-bottom:10px}
 .note{text-align:center;margin-top:12px;font-size:.92rem}
-footer{background:var(--green);color:var(--cream);text-align:center;padding:30px 0 90px}
+footer{background:var(--green);color:var(--cream);padding:40px 0 90px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.credit{margin-top:22px;font-size:.85rem;opacity:.85}
+section{scroll-margin-top:90px}
 .wa{position:fixed;right:16px;bottom:16px;background:#1f9d55;color:#fff;padding:12px 20px;border-radius:40px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px #0004;transition:transform .2s}
 .wa:hover{transform:scale(1.07)}
 @keyframes in{from{opacity:0;transform:scale(.96)}}
@@ -60,16 +62,15 @@ footer{background:var(--green);color:var(--cream);text-align:center;padding:30px
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <nav><div class="brand">Desi Sahet Store</div><a href="#order">Your order</a></nav>
-    <div class="hero">
-      <h1>Ghar ka khana, aap ke darwazay tak</h1>
-      <p>Homemade food from our kitchen, delivered in Bahawalpur every Thursday and Sunday, 2 PM to 5 PM.</p>
-      <a class="btn" href="#menu">See the menu</a>
-    </div>
-  </div>
-</header>
+<header class="top"><nav class="wrap">
+  <a class="brand" href="#home">Desi Sahet Store</a>
+  <div class="links"><a href="#menu">Menu</a><a href="#order">Order</a><a href="#contact">Contact</a></div>
+</nav></header>
+<div class="hero" id="home"><div class="wrap">
+  <h1>Ghar ka khana, aap ke darwazay tak</h1>
+  <p>Homemade food delivered in Bahawalpur every Thursday and Sunday, 2 PM to 5 PM.</p>
+  <a class="btn" href="#menu">See the menu</a>
+</div></div>
 
 <main class="wrap">
   <section id="menu">
@@ -98,22 +99,30 @@ footer{background:var(--green);color:var(--cream);text-align:center;padding:30px
   </section>
 </main>
 
-<footer><div class="wrap"><div class="brand">Desi Sahet Store</div><p>Bahawalpur, Pakistan<br>WhatsApp 0320 6762272</p></div></footer>
+<footer id="contact"><div class="wrap cols">
+  <div><h3>Desi Sahet Store</h3><p>Small home-based food business in Bahawalpur, Pakistan.</p></div>
+  <div><h3>Delivery</h3><p>Thursday and Sunday<br>2 PM to 5 PM<br>Bahawalpur only</p></div>
+  <div><h3>Contact</h3><p><a href="https://wa.me/923206762272">WhatsApp: 0320 6762272</a><br><a href="#menu">Menu</a><br><a href="#order">Your order</a></p></div>
+</div>
+<p class="wrap credit">Sample photos from Wikimedia Commons (authors and licences on each page):
+<a href="https://commons.wikimedia.org/wiki/File:Sindhi_Biryani.JPG">biryani</a>, <a href="https://commons.wikimedia.org/wiki/File:Veg_-_Pulao.jpg">pulao</a>, <a href="https://commons.wikimedia.org/wiki/File:Besan_laddu_photo.JPG">laddu</a>, <a href="https://commons.wikimedia.org/wiki/File:Barfi-Diwali_sweet.jpg">barfi</a>.</p>
+<p class="wrap credit">© 2026 Desi Sahet Store</p></footer>
 <a class="wa" href="https://wa.me/923206762272?text=Assalam%20o%20Alaikum%2C%20I%20need%20help%20with%20an%20order." target="_blank" rel="noopener">WhatsApp support</a>
 
 <script>
 const WHATSAPP = "923206762272";
 const CUTOFF_HOUR = 12; // same-day orders close at 12 PM Pakistan time
 
-// Real photo lagani ho to img mein file name likhein, e.g. img:"biryani.jpg"
+// Apni photo lagane ke liye photo("...") ki jagah file name likhein, e.g. img:"biryani.jpg"
+function photo(f){ return "https://commons.wikimedia.org/wiki/Special:FilePath/" + encodeURIComponent(f) + "?width=700"; }
 const MENU = {
   4: [
-    {name:"Chicken Biryani", desc:"1 leg piece, with raita and salad", price:500, unit:"per plate", icon:"🍗", img:""},
-    {name:"Matar Pulao", desc:"Homemade rice cooked with green peas", price:350, unit:"per plate", icon:"🍛", img:""}
+    {name:"Chicken Biryani", desc:"1 leg piece, with raita and salad", price:500, unit:"per plate", icon:"🍗", img:photo("Sindhi Biryani.JPG")},
+    {name:"Matar Pulao", desc:"Homemade rice cooked with green peas", price:350, unit:"per plate", icon:"🍛", img:photo("Veg - Pulao.jpg")}
   ],
   0: [
-    {name:"Alsi ke Laddoo", desc:"Minimum order: 6 pieces", price:180, unit:"for 6 pieces", pack:6, icon:"🟤", img:""},
-    {name:"Daal ki Barfi", desc:"Minimum order: 6 pieces", price:180, unit:"for 6 pieces", pack:6, icon:"🟨", img:""}
+    {name:"Alsi ke Laddoo", desc:"Minimum order: 6 pieces", price:180, unit:"for 6 pieces", pack:6, icon:"🟤", img:photo("Besan laddu photo.JPG")},
+    {name:"Daal ki Barfi", desc:"Minimum order: 6 pieces", price:180, unit:"for 6 pieces", pack:6, icon:"🟨", img:photo("Barfi-Diwali sweet.jpg")}
   ]
 };
 
@@ -141,7 +150,7 @@ function renderMenu(){
   $("date").textContent = `Delivery on ${dateText(active)}, 2 PM to 5 PM`;
   $("grid").innerHTML = MENU[active].map((i,n) => `
     <article class="card">
-      <div class="pic">${i.img ? `<img src="${i.img}" alt="${i.name}">` : `<span aria-hidden="true">${i.icon}</span>`}</div>
+      <div class="pic">${i.img ? `<span aria-hidden="true">${i.icon}</span><img src="${i.img}" alt="${i.name}" loading="lazy" onerror="this.remove()">` : `<span aria-hidden="true">${i.icon}</span>`}</div>
       <div class="info">
         <h3>${i.name}</h3><p>${i.desc}</p>
         <p class="price">Rs. ${i.price} <small>${i.unit}</small></p>
